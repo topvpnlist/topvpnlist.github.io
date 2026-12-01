@@ -1,4 +1,4 @@
-# 顶级VPN列表 - 11月22日21M/S|免费Shadowrocket节点/V2ray节点/SSR节点/Singbox节点/Clash节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-11-22 07:57:54
+# 顶级VPN列表 - 12月1日22.2M/S|免费Singbox节点/Clash节点/SSR节点/Shadowrocket节点/V2ray节点节点推荐，V2rayC梯子购买推荐  更新时间 2026-12-01 10:48:11
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://topvpnlist.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://topvpnlist.github.io/uploads/2026/11/0-20261122.yaml
-- https://topvpnlist.github.io/uploads/2026/11/1-20261122.yaml
-- https://topvpnlist.github.io/uploads/2026/11/2-20261122.yaml
-- https://topvpnlist.github.io/uploads/2026/11/3-20261122.yaml
-- https://topvpnlist.github.io/uploads/2026/11/4-20261122.yaml
+- https://topvpnlist.github.io/uploads/2026/12/0-20261201.yaml
+- https://topvpnlist.github.io/uploads/2026/12/1-20261201.yaml
+- https://topvpnlist.github.io/uploads/2026/12/2-20261201.yaml
+- https://topvpnlist.github.io/uploads/2026/12/3-20261201.yaml
+- https://topvpnlist.github.io/uploads/2026/12/4-20261201.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://topvpnlist.github.io/uploads/2026/11/0-20261122.txt
-- https://topvpnlist.github.io/uploads/2026/11/1-20261122.txt
-- https://topvpnlist.github.io/uploads/2026/11/2-20261122.txt
-- https://topvpnlist.github.io/uploads/2026/11/3-20261122.txt
-- https://topvpnlist.github.io/uploads/2026/11/4-20261122.txt
+- https://topvpnlist.github.io/uploads/2026/12/0-20261201.txt
+- https://topvpnlist.github.io/uploads/2026/12/1-20261201.txt
+- https://topvpnlist.github.io/uploads/2026/12/2-20261201.txt
+- https://topvpnlist.github.io/uploads/2026/12/3-20261201.txt
+- https://topvpnlist.github.io/uploads/2026/12/4-20261201.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://topvpnlist.github.io/uploads/2026/11/20261122.json
+- https://topvpnlist.github.io/uploads/2026/12/20261201.json
 
 ## 更多Clash节点订阅 ：
 
